@@ -1,0 +1,20 @@
+{
+    "name": "andres/workshop",
+    "description": "examen 3",
+    "type": "project",
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Andres\\Workshop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Andrés Crespo",
+            "email": "acrerosj@canariaseducacion.es"
+        }
+    ],
+    "minimum-stability": "stable"
+}
